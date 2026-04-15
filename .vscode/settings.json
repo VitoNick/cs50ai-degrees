@@ -1,0 +1,20 @@
+{
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  
+  "python.analysis.typeCheckingMode": "basic",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.autoImportCompletions": true,
+
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter"
+  },
+
+  "editor.codeActionsOnSave": {
+    "source.fixAll.ruff": "explicit",
+    "source.organizeImports.ruff": "explicit"
+  },
+
+  "[django-html]": {
+    "editor.defaultFormatter": "monosans.djlint"
+  }
+}
