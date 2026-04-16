@@ -1,19 +1,8 @@
-CS50w Project Template
+## Setup
 
-Setup  
-Windows (PowerShell):
-    .\scripts\setup.ps1
-    (Run setup and activate the venv in PowerShell. Use Git Bash only for git commands.)
+This project requires **Python 3.12**.
 
+### Check Python
 macOS / Linux:
-    bash scripts/setup.sh
-
-Run server:
-    python manage.py runserver
-
-Notes
-- requirements.txt = runtime packages
-- requirements-dev.txt = optional dev tools
-- .venv is local and ignored by Git
-- Git Bash activation (Windows only):
-    bash scripts/activate-bash.sh   # optional helper
+```bash
+python3.12 --version
